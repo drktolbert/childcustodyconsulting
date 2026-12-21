@@ -1,5 +1,5 @@
 # Dr. Kristin Tolbert - Child Custody Consulting
-# https://www.childcustodyconsulting.com
+# https://childcustodyconsulting.com
 # Robots.txt - Optimized for Google SEO and AI Search Visibility
 # Updated: February 2026
 
@@ -136,4 +136,4 @@ Allow: /
 # Gemini uses Google-Extended (now allowed above)
 
 # === SITEMAPS ===
-Sitemap: https://www.childcustodyconsulting.com/sitemap.xml
+Sitemap: https://childcustodyconsulting.com/sitemap.xml
