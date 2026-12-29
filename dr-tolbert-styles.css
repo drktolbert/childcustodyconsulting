@@ -1244,3 +1244,13 @@ html {
     color: #000;
   }
 }
+
+/* ============================================
+   PHOTO WITH NAME
+   ============================================ */
+.dr-byline { display: inline-flex; align-items: center; gap: var(--spacing-4); margin: 0 0 var(--spacing-6); color: var(--color-gray-800); text-decoration: none; line-height: 1.5; font-size: var(--text-base); }
+.dr-byline:hover strong { text-decoration: underline; }
+.dr-byline .author-photo { flex: 0 0 80px; }
+.about-photo { width: 280px; height: auto; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); }
+.hero-photo img { height: auto; }
+.author-photo-large { display: block; }
